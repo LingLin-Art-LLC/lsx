@@ -1,7 +1,7 @@
 [spirit]
 name = "lsx"
 kind = "bin"
-version = "2030.0.0"
+version = "2030.0.1"
 repository = "https://github.com/LingLin-Art-LLC/lsx"
 icon = "assets/icon.svg"
 targets = ["web", "win", "lin", "mac", "macarm", "pios", "lingos", "lingos-rpi", "android", "ios"]
@@ -15,7 +15,7 @@ level    = "铁"
 source   = "src"
 
 [root]
-core = { version = "2030.0", language = "en" }
+core = { version = "2030.1", language = "en" }
 
 [depends]
 # Add dependencies: spirit-name = { version = "x.y.z" }
