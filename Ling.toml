@@ -1,7 +1,8 @@
 [spirit]
 name = "lsx"
 kind = "bin"
-version = "2030.0.1"
+version = "2030.0.2"
+entry = "src/start.ling"
 repository = "https://github.com/LingLin-Art-LLC/lsx"
 icon = "assets/icon.svg"
 targets = ["web", "win", "lin", "mac", "macarm", "pios", "lingos", "lingos-rpi", "android", "ios"]
