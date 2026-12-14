@@ -1,0 +1,24 @@
+build/
+.lock/
+*.ling-build/
+.ling-build/
+dist/
+# --- not for publishing (release sweep 2026-12) ---
+.ling-build*.log
+target/
+dist.*/
+builds/
+cache/
+__pycache__/
+ling_modules/
+*.log
+*.exe
+*.db
+*.sqlite
+*.sqlite3
+.env
+*.key
+*.pem
+*.log.*
+.relay/
+.autosave/

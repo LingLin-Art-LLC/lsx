@@ -1,0 +1,26 @@
+# Consulted by `lingfu seed` and `lingfu publish` -- keep keyfiles,
+# recovery shares, and other sensitive or oversized local-only files
+# out of both, in one place. One glob pattern per line.
+seed.wav
+*.share
+*.key
+*.pem
+# --- not for publishing (release sweep 2026-12) ---
+.ling-build/
+.ling-build*.log
+target/
+dist/
+dist.*/
+builds/
+cache/
+__pycache__/
+ling_modules/
+*.log
+*.exe
+*.db
+*.sqlite
+*.sqlite3
+.env
+*.log.*
+.relay/
+.autosave/
